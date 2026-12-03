@@ -56,6 +56,15 @@ A project focused on family-school dialogue, parenting, and understanding Swedis
 
 [Visit Familjebron Sverige](https://familjebronsverige.se)
 
+## Episodes in production
+
+| Project | Episode | Status |
+| --- | --- | --- |
+| Stockholm Guide | [Skärholmen](projects/stockholm-guide/skarholmen/01-brief-and-sources.md) | Planning pack ready for review |
+| Arab Sweden (عرب السويد) | [Loftahammar](projects/arab-sweden/loftahammar/01-brief-and-sources.md) | Draft |
+
+Live status: [tracking/production-status.md](tracking/production-status.md)
+
 ## My content workflow
 
 I use a seven-stage process called **RAED7**:
