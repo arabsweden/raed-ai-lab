@@ -13,7 +13,7 @@
 | الدور | المشهد | المرجع المرفق |
 |---|---|---|
 | 1 | 2 | بلا مرجع (اختياري: صورة حقيقية لساحل Loftahammar) |
-| 2 | 4 | الملف 01-loftahammars-kyrka-color-2010.jpg كإطار أول |
+| 2 | 4 | الملف 01b-loftahammars-kyrka-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 3 | 3 | بلا مرجع (إعادة تمثيل) |
 | 4 | 6 | بلا مرجع (اختياري: صورة حقيقية لـ Rågö) |
 | 5 | 7 | الملف 06-vaderskar-island-buildings-2018.jpg للمكان |
@@ -33,10 +33,10 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No second
 ```
 
 ## 2) المشهد 4
-المرجع: الملف 01-loftahammars-kyrka-color-2010.jpg كإطار أول
+المرجع: الملف 01b-loftahammars-kyrka-9x16.jpg كإطار أول (النسخة المقصوصة 9:16)
 ```text
 Create one vertical 9:16 documentary shot, duration 8 seconds.
-Loftahammars kyrka, the 18th-century parish church, exactly matching the supplied real location photo: smooth white plastered walls, a square west tower with arched windows, a green copper cupola topped by a small lantern with a balcony, clock faces and a gilded cross, a green metal roof over the nave, churchyard and old trees around it. A quiet churchyard path with old trees in the foreground. One slow upward tilt from the path to the church tower. Warm afternoon side light, realistic documentary look.
+Loftahammars kyrka, the 18th-century parish church, exactly matching the supplied real location photo: smooth white plastered walls, a square west tower with arched windows, a green copper cupola topped by a small lantern with a balcony, clock faces and a gilded cross, a green metal roof over the nave, churchyard and old trees around it. Churchyard with gravestones and flowers in the foreground. One slow forward push-in toward the church tower. Warm afternoon side light, realistic documentary look.
 Use only the supplied real location reference; do not invent or alter the church architecture.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
 Sound: one distant church bell strike, light birdsong.
