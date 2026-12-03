@@ -87,6 +87,7 @@ Loftahammar ← موقعها على الساحل ← Hammars kapell ← Loftaham
 | 5 | [Väderskärs kapell - KMB - 16000200090758](https://commons.wikimedia.org/wiki/File:V%C3%A4dersk%C3%A4rs_kapell_-_KMB_-_16000200090758.jpg) — الألواح المرسومة | **اللقطة الأرشيفية للمشهد 7 (67–70)** | ملكية عامة (KMB) |
 | 6 | [Byggnader på Väderskär (2)](https://commons.wikimedia.org/wiki/File:Byggnader_p%C3%A5_V%C3%A4dersk%C3%A4r_(2).jpg) — بيوت الجزيرة، 2018 | **الإطار الأول للمشهد 7** بعد قصّها 9:16 (`06b-vaderskar-9x16.jpg`). فيها عرعر وصخور وكوخا صيد رماديان؛ الكنيسة لا تظهر فيها | CC BY-SA 4.0، Erik Wannee. اذكر المصور والرخصة. |
 | 7 | [0012Rågö.jpg](https://commons.wikimedia.org/wiki/File:0012R%C3%A5g%C3%B6.jpg) — صورة جوية لـ Rågö by، 2020، ضمن تصنيف «Rågö naturreservat, Västerviks kommun» | **الإطار الأول للمشهد 6** بعد قصّها 9:16 (`07b-rago-by-9x16.jpg`) | CC BY-SA 4.0، Leif Gustafsson (Wiki Loves Earth 2021). اذكر المصور والرخصة. |
+| 8 | [Loftahammar's yacht hamnen - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Loftahammar%27s_yacht_hamnen_-_panoramio.jpg) — ميناء اليخوت، 2013-07-19، تصنيف Loftahammar | **الإطار الأول للمشهد 2** بعد قصّها 9:16 (`08b-loftahammar-marina-9x16.jpg`) | CC BY-SA 3.0، JDfromW (Panoramio). اذكر المصور والرخصة. |
 
 وصف Loftahammars kyrka من الصورة 1: جدران بيضاء ملساء، برج غربي مربع بنوافذ مقوسة، قبة نحاسية خضراء فوقها فانوس بشرفة وساعة وصليب ذهبي، سقف معدني أخضر، مقبرة وأشجار حولها.
 

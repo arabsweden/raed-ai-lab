@@ -9,7 +9,7 @@
 ```text
 Create one vertical 9:16 travel documentary shot, target duration 10 seconds if supported.
 Medium shot of the reference presenter standing on smooth pink-grey granite rocks above calm Baltic water, pine-covered skerries and small islands behind him. He turns from the sea to look into the camera and speaks. One slow backward dolly that gradually reveals more islands around him. Golden hour, sun behind his shoulder, soft bounce light on the face.
-Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural expression. Identity consistency requires review.
+Use the uploaded portrait as the primary identity reference. Match it exactly: short dense curly dark hair with grey strands, thick dark eyebrows, dark brown eyes, a full short dark beard with grey hairs, a mustache and a small goatee tuft below the lower lip. Same outfit in every shot: a dark navy casual jacket over a blue-and-white gingham checked shirt. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural expression. Identity consistency requires review.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
 "بَلْدَةٌ صَغِيرَةٌ جِدًّا عَلَى سَاحِلِ السُّوَيْدِ، لَكِنَّهَا بَوَّابَةٌ إِلَى مِئَاتِ الْجُزُرِ وَالصُّخُورِ. هَذِهِ Loftahammar، فَهَلْ سَمِعْتُمْ بِهَا مِنْ قَبْلُ؟"
@@ -20,16 +20,17 @@ No captions, titles, logos, watermark, Arabic text or generated signs. Place lab
 
 ## المشهد 2
 ```text
-Create one vertical 9:16 aerial documentary shot, target duration 10 seconds if supported.
-Wide aerial view of a small Swedish coastal village on the Baltic east coast matching the supplied location photo: red wooden houses with white trim, a small harbor, a quiet road, and an archipelago of rocky, pine-covered islands spread toward the horizon. One slow forward aerial glide along the coastline. Soft clear daylight, realistic colors. No people in focus.
-Use only the supplied real location reference; do not invent identifiable buildings, churches or geography.
+Create one vertical 9:16 documentary travel shot, target duration 10 seconds if supported.
+Start exactly from the supplied first-frame photo of Loftahammar on the Swedish Baltic east coast: a quiet residential street sloping down toward a small marina full of white sailboats and motorboats, a long white garden wall on the left, a green tree, a street lamp, a calm bay and a dark pine-forested shore across the water, a wide blue summer sky with soft white clouds. One slow forward camera glide down the street toward the marina. Clear summer daylight as in the photo, realistic colors, a light breeze moving the leaves.
+Keep the street, wall, boats and shoreline exactly as in the photo. Do not add people, cars, signs, flags or new buildings.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
 "تَقَعُ Loftahammar عَلَى السَّاحِلِ الشَّرْقِيِّ لِلسُّوَيْدِ، بَيْنَ Valdemarsvik وَ Västervik. تَتْبَعُ بَلَدِيَّةَ Västervik فِي مُقَاطَعَةِ Kalmar، وَأَمَامَهَا مُبَاشَرَةً أَرْخَبِيلُ Tjust."
-Sound: high soft wind, faint sea.
+Sound: soft wind, rigging clinking faintly in the marina, distant gulls.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
 ```
 النطق: Loftahammar وValdemarsvik وVästervik وKalmar وTjust بالسويدية.
+المرجع: `08b-loftahammar-marina-9x16.jpg` إطارًا أول (ميناء اليخوت في Loftahammar، 2013، JDfromW، CC BY-SA 3.0).
 
 ## المشهد 3
 ```text
@@ -60,7 +61,7 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No second
 ```text
 Create one vertical 9:16 travel documentary shot, target duration 10 seconds if supported.
 The reference presenter stands on the open deck of a small passenger archipelago boat on a sunny summer day, holding the railing and looking at rocky, pine-covered islands passing by. He does not speak; the narration is off-screen, so no lip movement. Sparkling water and a gentle wake. One steady lateral tracking shot from on board.
-Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural relaxed expression. Identity consistency requires review.
+Use the uploaded portrait as the primary identity reference. Match it exactly: short dense curly dark hair with grey strands, thick dark eyebrows, dark brown eyes, a full short dark beard with grey hairs, a mustache and a small goatee tuft below the lower lip. Same outfit in every shot: a dark navy casual jacket over a blue-and-white gingham checked shirt. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural relaxed expression. Identity consistency requires review.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization, as off-screen voice-over. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
 "فِي الصَّيْفِ، تَنْطَلِقُ قَوَارِبُ الْأَرْخَبِيلِ مِنْ هُنَا إِلَى جُزُرٍ مِثْلِ Hasselö وَ Rågö، وَحَوْلَكَ صُخُورٌ وَغَابَاتٌ وَمَاءٌ فِي كُلِّ اتِّجَاهٍ."
@@ -101,7 +102,7 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No second
 ```text
 Create one vertical 9:16 travel documentary shot, target duration 10 seconds if supported.
 Medium close-up of the reference presenter on a small wooden jetty in a quiet Swedish coastal harbor at sunset, small boats moored behind him, calm water. He looks into the camera and asks a friendly question. Leave clear space above his head for a place label added in editing. One slow forward push-in toward his face. Warm sunset light, face clearly lit and balanced with the background.
-Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural warm expression. Identity consistency requires review.
+Use the uploaded portrait as the primary identity reference. Match it exactly: short dense curly dark hair with grey strands, thick dark eyebrows, dark brown eyes, a full short dark beard with grey hairs, a mustache and a small goatee tuft below the lower lip. Same outfit in every shot: a dark navy casual jacket over a blue-and-white gingham checked shirt. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural warm expression. Identity consistency requires review.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
 "بَلْدَةٌ صَغِيرَةٌ، وَوَرَاءَهَا بَحْرٌ مِنَ الْجُزُرِ. لَوْ زُرْتُمْ Loftahammar، فَإِلَى أَيِّ جَزِيرَةٍ تَبْدَؤُونَ رِحْلَتَكُمْ؟ اكْتُبُوا لَنَا فِي التَّعْلِيقَاتِ."

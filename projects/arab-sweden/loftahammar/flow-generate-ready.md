@@ -12,7 +12,7 @@
 ## ترتيب التوليد
 | الدور | المشهد | المرجع المرفق |
 |---|---|---|
-| 1 | 2 | بلا مرجع (اختياري: صورة حقيقية لساحل Loftahammar) |
+| 1 | 2 | الملف 08b-loftahammar-marina-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 2 | 4 | الملف 01b-loftahammars-kyrka-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 3 | 3 | بلا مرجع (إعادة تمثيل) |
 | 4 | 6 | الملف 07b-rago-by-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
@@ -22,13 +22,13 @@
 | 8 | 8 | صورة الهوية |
 
 ## 1) المشهد 2
-المرجع: بلا مرجع (اختياري: صورة حقيقية لساحل Loftahammar)
+المرجع: الملف 08b-loftahammar-marina-9x16.jpg كإطار أول (النسخة المقصوصة 9:16)
 ```text
-Create one vertical 9:16 aerial documentary shot, duration 8 seconds.
-Wide aerial view of a small Swedish coastal village on the Baltic east coast: red wooden houses with white trim, a small harbor, a quiet road, and an archipelago of rocky, pine-covered islands spread toward the horizon. One slow forward aerial glide along the coastline. Soft clear daylight, realistic colors. No people in focus.
-Do not invent identifiable buildings, churches or geography.
+Create one vertical 9:16 documentary travel shot, duration 8 seconds.
+Start exactly from the supplied first-frame photo of Loftahammar on the Swedish Baltic east coast: a quiet residential street sloping down toward a small marina full of white sailboats and motorboats, a long white garden wall on the left, a green tree, a street lamp, a calm bay and a dark pine-forested shore across the water, a wide blue summer sky with soft white clouds. One slow forward camera glide down the street toward the marina. Clear summer daylight as in the photo, realistic colors, a light breeze moving the leaves.
+Keep the street, wall, boats and shoreline exactly as in the photo. Do not add people, cars, signs, flags or new buildings.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
-Sound: high soft wind, faint sea.
+Sound: soft wind, rigging clinking faintly in the marina, distant gulls.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
 ```
 
@@ -81,7 +81,7 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No second
 ```text
 Create one vertical 9:16 travel documentary shot, duration 8 seconds.
 Medium shot of the reference presenter standing on smooth pink-grey granite rocks above calm Baltic water, pine-covered skerries and small islands behind him. He turns from the sea and looks calmly into the camera with a slight smile, without speaking. One slow backward dolly that gradually reveals more islands around him. Golden hour, sun behind his shoulder, soft bounce light on the face.
-Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural expression. Identity consistency requires review.
+Use the uploaded portrait as the primary identity reference. Match it exactly: short dense curly dark hair with grey strands, thick dark eyebrows, dark brown eyes, a full short dark beard with grey hairs, a mustache and a small goatee tuft below the lower lip. Same outfit in every shot: a dark navy casual jacket over a blue-and-white gingham checked shirt. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural expression. Identity consistency requires review.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
 Sound: soft waves, one distant seagull, light wind.
 No captions, titles, logos, watermark, Arabic text or generated signs. Place labels are added in editing only. No secondary camera move. No morphing, distorted face, duplicated people or extra limbs. Music will be added in editing.
@@ -92,7 +92,7 @@ No captions, titles, logos, watermark, Arabic text or generated signs. Place lab
 ```text
 Create one vertical 9:16 travel documentary shot, duration 8 seconds.
 The reference presenter stands on the open deck of a small passenger archipelago boat on a sunny summer day, holding the railing and looking at rocky, pine-covered islands passing by. He does not speak. Sparkling water and a gentle wake. One steady lateral tracking shot from on board.
-Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural relaxed expression. Identity consistency requires review.
+Use the uploaded portrait as the primary identity reference. Match it exactly: short dense curly dark hair with grey strands, thick dark eyebrows, dark brown eyes, a full short dark beard with grey hairs, a mustache and a small goatee tuft below the lower lip. Same outfit in every shot: a dark navy casual jacket over a blue-and-white gingham checked shirt. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural relaxed expression. Identity consistency requires review.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
 Sound: low boat engine, light spray, one seagull.
 No captions, titles, logos, watermark, Arabic text, boat names or generated signs. No secondary camera move. No morphing, distorted face, duplicated people or extra limbs. Music will be added in editing.
@@ -103,7 +103,7 @@ No captions, titles, logos, watermark, Arabic text, boat names or generated sign
 ```text
 Create one vertical 9:16 travel documentary shot, duration 8 seconds.
 Medium close-up of the reference presenter on a small wooden jetty in a quiet Swedish coastal harbor at sunset, small boats moored behind him, calm water. He looks into the camera with a warm, inviting expression and a small nod, without speaking. Leave clear space above his head for a place label added in editing. One slow forward push-in toward his face. Warm sunset light, face clearly lit and balanced with the background.
-Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural warm expression. Identity consistency requires review.
+Use the uploaded portrait as the primary identity reference. Match it exactly: short dense curly dark hair with grey strands, thick dark eyebrows, dark brown eyes, a full short dark beard with grey hairs, a mustache and a small goatee tuft below the lower lip. Same outfit in every shot: a dark navy casual jacket over a blue-and-white gingham checked shirt. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural warm expression. Identity consistency requires review.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
 Sound: water lapping against the jetty, very low.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing, distorted face, duplicated people or extra limbs. Music will be added in editing.
