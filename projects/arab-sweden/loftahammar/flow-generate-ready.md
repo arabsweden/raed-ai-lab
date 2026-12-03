@@ -16,7 +16,7 @@
 | 2 | 4 | الملف 01b-loftahammars-kyrka-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 3 | 3 | بلا مرجع (إعادة تمثيل) |
 | 4 | 6 | بلا مرجع (اختياري: صورة حقيقية لـ Rågö) |
-| 5 | 7 | الملف 06-vaderskar-island-buildings-2018.jpg للمكان |
+| 5 | 7 | الملف 06b-vaderskar-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 6 | 1 | صورة الهوية (صورتك) |
 | 7 | 5 | صورة الهوية |
 | 8 | 8 | صورة الهوية |
@@ -65,13 +65,14 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No second
 ```
 
 ## 5) المشهد 7
-المرجع: الملف 06-vaderskar-island-buildings-2018.jpg للمكان
+المرجع: الملف 06b-vaderskar-9x16.jpg كإطار أول (النسخة المقصوصة 9:16)
+في المونتاج: استخدم أول 7 ثوانٍ من المقطع، ثم الصورة الأرشيفية 05-vaderskars-kapell-painted-panels-bw.jpg آخر 3 ثوانٍ مع جملة «وَلَهَا كَنِيسَةٌ صَغِيرَةٌ قَدِيمَةٌ». لا نولّد الكنيسة.
 ```text
 Create one vertical 9:16 documentary shot, duration 8 seconds.
-A small old 17th-century chapel on a bare granite island in the outer Swedish archipelago, matching the supplied island reference photo and this verified description: a low timber building clad in red-painted wooden panelling, a tiled gable (saddle) roof, a small porch with the door on the west side. Old fishermen's houses and wooden boats nearby, open sea behind. One slow cinematic orbit around the chapel. Moody golden evening light, wind moving the grass.
-Use only the supplied real location reference; do not invent or alter the chapel or houses.
+Start exactly from the supplied first-frame photo of Väderskär, a small island in the outer Swedish archipelago: dense juniper bushes in the foreground, tall dry grass and smooth grey granite rocks, birch and oak trees, and one small old weathered grey timber fishing hut with a dark roof among the trees. One slow forward push-in through the juniper toward the old hut. Clear summer afternoon light as in the photo, a light wind moving the grass and leaves. Realistic documentary look.
+Keep the hut and landscape exactly as in the photo. Do not add a church, chapel, red buildings, people, boats or sea that are not in the photo.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
-Sound: sea wind, waves breaking on rock.
+Sound: wind in the grass, distant waves.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
 ```
 
