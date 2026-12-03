@@ -15,7 +15,7 @@
 | 1 | 2 | بلا مرجع (اختياري: صورة حقيقية لساحل Loftahammar) |
 | 2 | 4 | الملف 01b-loftahammars-kyrka-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 3 | 3 | بلا مرجع (إعادة تمثيل) |
-| 4 | 6 | بلا مرجع (اختياري: صورة حقيقية لـ Rågö) |
+| 4 | 6 | الملف 07b-rago-by-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 5 | 7 | الملف 06b-vaderskar-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 6 | 1 | صورة الهوية (صورتك) |
 | 7 | 5 | صورة الهوية |
@@ -54,13 +54,13 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No modern
 ```
 
 ## 4) المشهد 6
-المرجع: بلا مرجع (اختياري: صورة حقيقية لـ Rågö)
+المرجع: الملف 07b-rago-by-9x16.jpg كإطار أول (النسخة المقصوصة 9:16)
 ```text
-Create one vertical 9:16 nature documentary shot, duration 8 seconds.
-A narrow hiking path on a Swedish archipelago island nature reserve: pine trees, smooth granite outcrops, juniper, and the open sea visible at the end of the path; a few small red wooden houses of the island village in the background. One slow forward walking-pace tracking shot along the path. Diffused summer light through the trees. No people in focus.
-Do not invent identifiable buildings or geography.
+Create one vertical 9:16 aerial nature documentary shot, duration 8 seconds.
+Start exactly from the supplied first-frame aerial photo of Rågö by, a small village inside an island nature reserve in the Swedish archipelago: a long red-painted wooden barn with a grey roof, a dark house with a yellow gable, small red outbuildings, a gravel path, a green meadow, smooth grey granite outcrops and dense pine and deciduous forest all around. One slow forward aerial glide over the village, very slowly tilting the view toward the forest beyond. Bright clear early-summer daylight as in the photo, realistic colors.
+Keep every building, path and rock exactly as in the photo. Do not add new buildings, people, vehicles, boats or roads.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
-Sound: footsteps on rock and pine needles, soft rustle, distant sea.
+Sound: soft high wind, birdsong, distant sea.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
 ```
 
