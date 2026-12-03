@@ -2,7 +2,7 @@
 الحالة: جاهزة للنسخ، لم تُنفّذ. لا اسم صاحب القناة داخل البرومبت.
 للمشاهد 1 و5 و8 أرفق صورة الهوية. وللمشاهد 2 و4 و6 و7 أرفق صورة حقيقية للمكان.
 المدة 10 ثوانٍ هدف مونتاج. إذا كان الطراز يدعم 8 ثوانٍ فقط، مدّد في المونتاج أو اختصر النص.
-التوليد المدفوع ينتظر عرض التكلفة وموافقة رائد. التكلفة غير متحققة حتى اختيار الأداة والطراز.
+التوليد المدفوع ينتظر عرض التكلفة وموافقة رائد. خطة أقل تكلفة في آخر هذا الملف.
 البديل الأضمن للصوت: ولّد اللقطات صامتة، وسجّل التعليق منفصلًا في AI Studio أو بصوتك.
 
 ## المشهد 1
@@ -46,7 +46,7 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No modern
 ## المشهد 4
 ```text
 Create one vertical 9:16 documentary shot, target duration 10 seconds if supported.
-Loftahammars kyrka, the 18th-century parish church, exactly matching the supplied real location photo in shape, color and tower. A quiet churchyard path with old trees in the foreground. One slow upward tilt from the path to the church tower. Warm afternoon side light, realistic documentary look.
+Loftahammars kyrka, the 18th-century parish church, exactly matching the supplied real location photo: smooth white plastered walls, a square west tower with arched windows, a green copper cupola topped by a small lantern with a balcony, clock faces and a gilded cross, a green metal roof over the nave, churchyard and old trees around it. A quiet churchyard path with old trees in the foreground. One slow upward tilt from the path to the church tower. Warm afternoon side light, realistic documentary look.
 Use only the supplied real location reference; do not invent or alter the church architecture.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
@@ -85,7 +85,7 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No second
 ## المشهد 7
 ```text
 Create one vertical 9:16 documentary shot, target duration 10 seconds if supported.
-A small old 17th-century chapel on a bare granite island in the outer Swedish archipelago, exactly matching the supplied real location photo: a low timber building clad in red-painted wooden panelling, a tiled gable (saddle) roof, a small porch with the door on the west side. Old fishermen's houses and wooden boats nearby, open sea behind. One slow cinematic orbit around the chapel. Moody golden evening light, wind moving the grass.
+A small old 17th-century chapel on a bare granite island in the outer Swedish archipelago, matching the supplied island reference photo and this verified description: a low timber building clad in red-painted wooden panelling, a tiled gable (saddle) roof, a small porch with the door on the west side. Old fishermen's houses and wooden boats nearby, open sea behind. One slow cinematic orbit around the chapel. Moody golden evening light, wind moving the grass.
 Use only the supplied real location reference; do not invent or alter the chapel or houses.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
@@ -112,3 +112,46 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No second
 احذف فقرة Audio وExact spoken dialogue، واكتب بدلها:
 `Silent clip with soft natural ambience only. No speech.`
 ثم سجّل التعليق منفصلًا. لا تعتمد مزامنة الشفاه دون مراجعة.
+
+## خطة التوليد بأقل تكلفة
+أعدّها Claude في 2026-12-03. التنفيذ في Flow يتم من حساب رائد؛ Claude لا يدخل حساب Google الشخصي.
+
+### الأسعار (غير متحقق على الصفحة نفسها)
+المصدر: صفحة مساعدة Google «Manage your Google Flow credits»:
+https://support.google.com/flow/answer/16526234
+لم أستطع فتح الصفحة من بيئة العمل؛ الأرقام من ملخص بحث بتاريخ 2026-12-03. تحقق من الرقم الظاهر في Flow قبل الضغط على «توليد».
+
+| الطراز | الرصيد لكل فيديو (غير Ultra) | Ultra |
+|---|---|---|
+| Veo 3.1 Lite | 10 | 5 |
+| Veo 3.1 Fast | 20 | 10 |
+| Veo 3.1 Quality | 100 | 100 |
+
+- المدة لكل توليد 4 أو 6 أو 8 ثوانٍ. لا يوجد 10 ثوانٍ: نولّد 8 ثوانٍ ونمدّ في المونتاج.
+- الرصيد يُحسب لكل فيديو ناتج: إذا طلبت نسختين من البرومبت نفسه تدفع مرتين.
+- رصيد رائد الحالي ونوع اشتراكه: غير معروفين لي.
+
+### القواعد
+1. **عدد النتائج = 1** في إعدادات Flow قبل كل توليد.
+2. **Veo 3.1 Lite** لكل المشاهد. ننتقل إلى Fast فقط للمشهد الذي يفشل مرتين، خصوصًا مشاهد رائد 1 و5 و8.
+3. **مدة 8 ثوانٍ، 9:16.** تحقق أن الطراز يدعم العمودي.
+4. **بلا كلام.** استبدل فقرة Audio وExact spoken dialogue في كل برومبت بالسطر:
+   `Silent clip with soft natural ambience only. No speech, no lip movement.`
+   ثم سجّل التعليق منفصلًا. هذا يمنع إعادة التوليد بسبب أخطاء النطق.
+   في المشهدين 1 و8 يصبح رائد صامتًا أمام الكاميرا (نظرة، إيماءة)، والصوت تعليق خارجي.
+5. **ابدأ بمشهد اختبار واحد:** المشهد 2 (بلا وجه). إذا كانت الجودة مقبولة، أكمل.
+6. **صورة البداية:** للمشهد 4 استخدم الصورة 1 من جدول المراجع كإطار أول، ولمشاهد رائد صورة الهوية.
+
+### الترتيب والتقدير
+| الترتيب | المشهد | السبب |
+|---|---|---|
+| 1 | 2 | اختبار رخيص بلا وجه |
+| 2 | 4 | الكنيسة الحقيقية بصورة مرجعية |
+| 3 | 3، 6، 7 | لقطات بلا وجه |
+| 4 | 1، 5، 8 | مشاهد رائد، تحتاج مراجعة هوية |
+
+- الحد الأدنى: 8 توليدات × 10 = **80 رصيدًا** (Lite، غير Ultra).
+- مع هامش إعادة 50٪: نحو **120 رصيدًا**.
+- إذا احتاجت مشاهد رائد الثلاثة Fast: أضف نحو 60.
+- هذه تقديرات من أسعار غير متحققة على الصفحة؛ الرقم الفعلي يظهر في Flow.
+
