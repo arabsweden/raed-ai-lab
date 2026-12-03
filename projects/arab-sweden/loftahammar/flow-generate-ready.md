@@ -12,7 +12,7 @@
 ## ترتيب التوليد
 | الدور | المشهد | المرجع المرفق |
 |---|---|---|
-| 1 | 2 | بلا مرجع (اختياري: صورة حقيقية لساحل Loftahammar) |
+| 1 | 2 | الملف 08b-loftahammar-marina-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 2 | 4 | الملف 01b-loftahammars-kyrka-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
 | 3 | 3 | بلا مرجع (إعادة تمثيل) |
 | 4 | 6 | الملف 07b-rago-by-9x16.jpg كإطار أول (النسخة المقصوصة 9:16) |
@@ -22,13 +22,13 @@
 | 8 | 8 | صورة الهوية |
 
 ## 1) المشهد 2
-المرجع: بلا مرجع (اختياري: صورة حقيقية لساحل Loftahammar)
+المرجع: الملف 08b-loftahammar-marina-9x16.jpg كإطار أول (النسخة المقصوصة 9:16)
 ```text
-Create one vertical 9:16 aerial documentary shot, duration 8 seconds.
-Wide aerial view of a small Swedish coastal village on the Baltic east coast: red wooden houses with white trim, a small harbor, a quiet road, and an archipelago of rocky, pine-covered islands spread toward the horizon. One slow forward aerial glide along the coastline. Soft clear daylight, realistic colors. No people in focus.
-Do not invent identifiable buildings, churches or geography.
+Create one vertical 9:16 documentary travel shot, duration 8 seconds.
+Start exactly from the supplied first-frame photo of Loftahammar on the Swedish Baltic east coast: a quiet residential street sloping down toward a small marina full of white sailboats and motorboats, a long white garden wall on the left, a green tree, a street lamp, a calm bay and a dark pine-forested shore across the water, a wide blue summer sky with soft white clouds. One slow forward camera glide down the street toward the marina. Clear summer daylight as in the photo, realistic colors, a light breeze moving the leaves.
+Keep the street, wall, boats and shoreline exactly as in the photo. Do not add people, cars, signs, flags or new buildings.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
-Sound: high soft wind, faint sea.
+Sound: soft wind, rigging clinking faintly in the marina, distant gulls.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
 ```
 
