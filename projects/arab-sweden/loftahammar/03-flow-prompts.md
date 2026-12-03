@@ -46,7 +46,7 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No modern
 ## المشهد 4
 ```text
 Create one vertical 9:16 documentary shot, target duration 10 seconds if supported.
-Loftahammars kyrka, the 18th-century parish church, exactly matching the supplied real location photo: smooth white plastered walls, a square west tower with arched windows, a green copper cupola topped by a small lantern with a balcony, clock faces and a gilded cross, a green metal roof over the nave, churchyard and old trees around it. A quiet churchyard path with old trees in the foreground. One slow upward tilt from the path to the church tower. Warm afternoon side light, realistic documentary look.
+Loftahammars kyrka, the 18th-century parish church, exactly matching the supplied real location photo: smooth white plastered walls, a square west tower with arched windows, a green copper cupola topped by a small lantern with a balcony, clock faces and a gilded cross, a green metal roof over the nave, churchyard and old trees around it. Churchyard with gravestones and flowers in the foreground. One slow forward push-in toward the church tower. Warm afternoon side light, realistic documentary look.
 Use only the supplied real location reference; do not invent or alter the church architecture.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
