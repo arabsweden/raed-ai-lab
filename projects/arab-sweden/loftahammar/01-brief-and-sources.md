@@ -74,3 +74,20 @@ Loftahammar ← موقعها على الساحل ← Hammars kapell ← Loftaham
 - صورة رائد: المشاهد 1 و5 و8. مرجع الهوية المعتاد (IMG_1517.jpeg). لم يُرفع في هذه المهمة.
 - صور أماكن حقيقية مطلوبة قبل Flow: ميناء Loftahammar، Loftahammars kyrka، قارب أرخبيل، Rågö by، Väderskärs kapell.
 - لا تولّد معلمًا محددًا من الخيال وتقدمه على أنه المكان الحقيقي.
+
+### صور الكنيستين (Wikimedia Commons، جُمعت 2026-12-03)
+الملفات نفسها لا تُرفع إلى GitHub؛ هذه روابطها ورخصها. نسخ 960 بكسل أو أقل أُرسلت لرائد في ملف مضغوط.
+
+| # | الصورة | الاستخدام | الرخصة والمصوّر |
+|---|---|---|---|
+| 1 | [Kirche Loftahammar.JPG](https://commons.wikimedia.org/wiki/File:Kirche_Loftahammar.JPG) — ملونة، 2010-09 | **المرجع الأساسي للمشهد 4** | CC BY-SA 3.0، Meleagros. عند عرضها في الفيديو: اذكر المصور والرخصة. |
+| 2 | [Loftahammars kyrka - KMB - 16000200084671](https://commons.wikimedia.org/wiki/File:Loftahammars_kyrka_-_KMB_-_16000200084671.jpg) — أبيض وأسود | مرجع إضافي للشكل؛ يصلح لقطة أرشيفية | ملكية عامة (Riksantikvarieämbetet، KMB) |
+| 3 | [Loftahammars kyrka - KMB - 16000200084663](https://commons.wikimedia.org/wiki/File:Loftahammars_kyrka_-_KMB_-_16000200084663.jpg) — رسم قديم ومخطط | لقطة أرشيفية اختيارية في المشهد 4 | ملكية عامة (KMB) |
+| 4 | [Väderskärs kapell - KMB - 16000200090757](https://commons.wikimedia.org/wiki/File:V%C3%A4dersk%C3%A4rs_kapell_-_KMB_-_16000200090757.jpg) — الداخل | لقطة أرشيفية اختيارية في المشهد 7 | ملكية عامة (KMB) |
+| 5 | [Väderskärs kapell - KMB - 16000200090758](https://commons.wikimedia.org/wiki/File:V%C3%A4dersk%C3%A4rs_kapell_-_KMB_-_16000200090758.jpg) — الألواح المرسومة | لقطة أرشيفية اختيارية في المشهد 7 | ملكية عامة (KMB) |
+| 6 | [Byggnader på Väderskär (2)](https://commons.wikimedia.org/wiki/File:Byggnader_p%C3%A5_V%C3%A4dersk%C3%A4r_(2).jpg) — بيوت الجزيرة، 2018 | مرجع لطبيعة Väderskär في المشهد 7 | CC BY-SA 4.0، Erik Wannee |
+
+وصف Loftahammars kyrka من الصورة 1: جدران بيضاء ملساء، برج غربي مربع بنوافذ مقوسة، قبة نحاسية خضراء فوقها فانوس بشرفة وساعة وصليب ذهبي، سقف معدني أخضر، مقبرة وأشجار حولها.
+
+**ناقص:** لم أجد صورة حرة لـ Väderskärs kapell من الخارج. في Commons صور KMB أخرى لم تُفحص بسبب حدّ الطلبات (مثل 16000200090766 و…0771 و…0772). صفحة Länsstyrelsen فيها صورة خارجية، لكنها محفوظة الحقوق (Katarina Sundberg)؛ لا ترفعها إلى Flow ولا تنشرها دون إذن.
+حتى نجد صورة خارجية: ولّد المشهد 7 من الوصف الموثق والصورة 6.
