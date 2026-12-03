@@ -71,16 +71,17 @@ No captions, titles, logos, watermark, Arabic text, boat names or generated sign
 
 ## المشهد 6
 ```text
-Create one vertical 9:16 nature documentary shot, target duration 10 seconds if supported.
-A narrow hiking path on a Swedish archipelago island nature reserve, matching the supplied real location photo: pine trees, smooth granite outcrops, juniper, and the open sea visible at the end of the path; a few small red wooden houses of the island village in the background. One slow forward walking-pace tracking shot along the path. Diffused summer light through the trees. No people in focus.
-Use only the supplied real location reference; do not invent identifiable buildings or geography.
+Create one vertical 9:16 aerial nature documentary shot, target duration 10 seconds if supported.
+Start exactly from the supplied first-frame aerial photo of Rågö by, a small village inside an island nature reserve in the Swedish archipelago: a long red-painted wooden barn with a grey roof, a dark house with a yellow gable, small red outbuildings, a gravel path, a green meadow, smooth grey granite outcrops and dense pine and deciduous forest all around. One slow forward aerial glide over the village, very slowly tilting the view toward the forest beyond. Bright clear early-summer daylight as in the photo, realistic colors.
+Keep every building, path and rock exactly as in the photo. Do not add new buildings, people, vehicles, boats or roads.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
 "جَزِيرَةُ Rågö جُزْءٌ مِنْ مَحْمِيَّةٍ طَبِيعِيَّةٍ مُنْذُ عَامِ أَلْفَيْنِ وَثَلَاثَةَ عَشَرَ، فِيهَا قَرْيَةٌ صَغِيرَةٌ، وَمَسَارَانِ لِلْمَشْيِ بَيْنَ الصُّخُورِ وَالْغَابَةِ وَالْبَحْرِ."
-Sound: footsteps on rock and pine needles, soft rustle, distant sea.
+Sound: soft high wind, birdsong, distant sea.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
 ```
 النطق: Rågö بالسويدية.
+المرجع: `07b-rago-by-9x16.jpg` إطارًا أول (صورة جوية حقيقية لـ Rågö by، Leif Gustafsson، CC BY-SA 4.0).
 
 ## المشهد 7
 ```text
