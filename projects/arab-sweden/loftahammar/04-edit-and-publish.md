@@ -29,11 +29,28 @@
 - تدريج لوني موحد: دافئ للساحل، وباهت للماضي في المشهد 3. لا فلاتر تجميل على وجه رائد.
 - تصدير 1080×1920، H.264، نسخة بلا علامة منصة.
 
-## الغلاف — اقتراح لم يُولّد
-- عمودي 1080×1920. رائد في الثلث السفلي جانبًا، وجهه طبيعي، خلفه الجزر الصخرية من لقطة المشهد 1.
-- النص الكبير أعلى الغلاف: Loftahammar.
-- ألوان: أزرق البحر، أحمر البيوت السويدية، لمسة ذهبية من الغروب.
-- لا تغطّ العينين. اختبر الاقتصاص داخل المنصة.
+## الغلاف — برومبت جاهز، لم يُولّد
+عمودي 1080×1920. أرفق صورة الهوية. النص لا يُولَّد داخل الصورة؛ يُضاف في المونتاج.
+
+### برومبت الصورة (9:16)
+```text
+Create one photorealistic vertical 9:16 cover image, 1080x1920.
+The reference presenter stands in the lower third of the frame, slightly to the right, on smooth pink-grey granite rocks above calm Baltic water. Waist-up to mid-thigh framing, body angled toward the sea, head turned to look into the camera with a warm, confident half-smile.
+Behind him: a wide Swedish archipelago of rocky, pine-covered islands and skerries spreading to the horizon, a few small red wooden cottages with white trim on the shore. Golden-hour light, sun low behind his shoulder, soft warm bounce light on the face, deep blue water, gentle warm sky.
+Keep the upper 35 percent of the frame as clean, uncluttered sky with soft gradient, reserved for a large title added later. Keep the bottom 15 percent free of important detail.
+Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Clothing: casual outdoor jacket in navy or dark green.
+Sharp focus on the face, natural skin texture, realistic documentary travel photography, high detail, vivid but natural colors.
+No text, no letters, no signs, no logos, no watermark, no subtitles. No distorted face, no extra limbs, no duplicated people.
+```
+
+### النص فوق الصورة (في المونتاج)
+- السطر الأعلى، كبير جدًا: **Loftahammar** بخط عريض أبيض، مع ظل ناعم أو حد داكن رفيع.
+- تحته سطر صغير بالسويدية: **Tjust skärgård**.
+- لا يغطي النص الوجه أو العينين، ويبقى داخل الثلث العلوي.
+- اختبر الغلاف مصغرًا على شاشة الهاتف، وتأكد أن الاسم مقروء.
+
+### نسخة YouTube الأفقية (عند الحاجة)
+استبدل السطر الأول بـ `Create one photorealistic horizontal 16:9 cover image, 1280x720.`، وضع المقدم في الثلث الأيمن، واحجز الثلث الأيسر للعنوان بدل الجزء العلوي.
 
 ## حزمة النشر
 أُعدت في 2026-12-03. كل معلومة فيها مطابقة لمصدر في `01-brief-and-sources.md`. لا نشر قبل موافقة رائد الصريحة.
@@ -85,9 +102,7 @@ DigitaltMuseum: https://digitaltmuseum.se/021016784440/loftahammars-kyrka
 #السويد
 
 ### الغلاف
-- النص الكبير: Loftahammar (بالسويدية فقط).
-- الصورة: رائد على الصخور من المشهد 1، والجزر خلفه. الوجه طبيعي، بعيد عن النص.
-- اختبره مصغرًا على شاشة الهاتف قبل النشر.
+البرومبت ونص الغلاف في قسم «الغلاف» أعلى هذا الملف.
 
 ### ملاحظات
 - لا تذكر عدد السكان ولا «خمسة آلاف جزيرة» في المنشور؛ غير متحققين.
