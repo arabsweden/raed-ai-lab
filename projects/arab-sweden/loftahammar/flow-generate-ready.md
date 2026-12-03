@@ -25,8 +25,8 @@
 المرجع: بلا مرجع (اختياري: صورة حقيقية لساحل Loftahammar)
 ```text
 Create one vertical 9:16 aerial documentary shot, duration 8 seconds.
-Wide aerial view of a small Swedish coastal village on the Baltic east coast matching the supplied location photo: red wooden houses with white trim, a small harbor, a quiet road, and an archipelago of rocky, pine-covered islands spread toward the horizon. One slow forward aerial glide along the coastline. Soft clear daylight, realistic colors. No people in focus.
-Use only the supplied real location reference; do not invent identifiable buildings, churches or geography.
+Wide aerial view of a small Swedish coastal village on the Baltic east coast: red wooden houses with white trim, a small harbor, a quiet road, and an archipelago of rocky, pine-covered islands spread toward the horizon. One slow forward aerial glide along the coastline. Soft clear daylight, realistic colors. No people in focus.
+Do not invent identifiable buildings, churches or geography.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
 Sound: high soft wind, faint sea.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
@@ -57,8 +57,8 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No modern
 المرجع: بلا مرجع (اختياري: صورة حقيقية لـ Rågö)
 ```text
 Create one vertical 9:16 nature documentary shot, duration 8 seconds.
-A narrow hiking path on a Swedish archipelago island nature reserve, matching the supplied real location photo: pine trees, smooth granite outcrops, juniper, and the open sea visible at the end of the path; a few small red wooden houses of the island village in the background. One slow forward walking-pace tracking shot along the path. Diffused summer light through the trees. No people in focus.
-Use only the supplied real location reference; do not invent identifiable buildings or geography.
+A narrow hiking path on a Swedish archipelago island nature reserve: pine trees, smooth granite outcrops, juniper, and the open sea visible at the end of the path; a few small red wooden houses of the island village in the background. One slow forward walking-pace tracking shot along the path. Diffused summer light through the trees. No people in focus.
+Do not invent identifiable buildings or geography.
 Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
 Sound: footsteps on rock and pine needles, soft rustle, distant sea.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
