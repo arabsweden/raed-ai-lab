@@ -85,15 +85,16 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No second
 ## المشهد 7
 ```text
 Create one vertical 9:16 documentary shot, target duration 10 seconds if supported.
-A small old 17th-century chapel on a bare granite island in the outer Swedish archipelago, matching the supplied island reference photo and this verified description: a low timber building clad in red-painted wooden panelling, a tiled gable (saddle) roof, a small porch with the door on the west side. Old fishermen's houses and wooden boats nearby, open sea behind. One slow cinematic orbit around the chapel. Moody golden evening light, wind moving the grass.
-Use only the supplied real location reference; do not invent or alter the chapel or houses.
+Start exactly from the supplied first-frame photo of Väderskär, a small island in the outer Swedish archipelago: dense juniper bushes in the foreground, tall dry grass and smooth grey granite rocks, birch and oak trees, and one small old weathered grey timber fishing hut with a dark roof among the trees. One slow forward push-in through the juniper toward the old hut. Clear summer afternoon light as in the photo, a light wind moving the grass and leaves. Realistic documentary look.
+Keep the hut and landscape exactly as in the photo. Do not add a church, chapel, red buildings, people, boats or sea that are not in the photo.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
 "وَفِي الْأَرْخَبِيلِ الْخَارِجِيِّ جَزِيرَةُ Väderskär. فِي أَوَائِلِ الْقَرْنِ التَّاسِعَ عَشَرَ عَاشَتْ فِيهَا اثْنَتَانِ وَعِشْرُونَ عَائِلَةً مِنَ الصَّيَّادِينَ، وَلَهَا كَنِيسَةٌ صَغِيرَةٌ قَدِيمَةٌ."
-Sound: sea wind, waves breaking on rock.
+Sound: wind in the grass, distant waves.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
 ```
 النطق: Väderskär بالسويدية.
+المرجع: `06b-vaderskar-9x16.jpg` إطارًا أول. اللقطة تغطي 60–67 فقط؛ آخر 3 ثوانٍ صورة أرشيفية للكنيسة (الصورة 05) تُضاف في المونتاج. لا نولّد الكنيسة لأنه لا توجد صورة خارجية حرة لها.
 
 ## المشهد 8
 ```text
@@ -140,7 +141,7 @@ https://support.google.com/flow/answer/16526234
    ثم سجّل التعليق منفصلًا. هذا يمنع إعادة التوليد بسبب أخطاء النطق.
    في المشهدين 1 و8 يصبح رائد صامتًا أمام الكاميرا (نظرة، إيماءة)، والصوت تعليق خارجي.
 5. **ابدأ بمشهد اختبار واحد:** المشهد 2 (بلا وجه). إذا كانت الجودة مقبولة، أكمل.
-6. **صورة البداية:** للمشهد 4 استخدم الصورة 1 من جدول المراجع كإطار أول، ولمشاهد رائد صورة الهوية.
+6. **صورة البداية:** للمشهد 4 الصورة 01b، وللمشهد 7 الصورة 06b (كلتاهما مقصوصة 9:16)، ولمشاهد رائد صورة الهوية.
 
 ### الترتيب والتقدير
 | الترتيب | المشهد | السبب |
