@@ -1,0 +1,126 @@
+# Loftahammar — ملف توليد Flow (جاهز للنسخ)
+
+## الإعدادات لكل مقطع
+- الطراز: **Veo 3.1 Lite**
+- المقاس: **9:16**
+- المدة: **8 ثوانٍ**
+- عدد النتائج: **1**
+- المقاطع صامتة؛ التعليق يُسجَّل منفصلًا (النص في آخر الملف).
+- تأكد من الرصيد الظاهر قبل كل توليد. التقدير غير المتحقق: 10 للمقطع (5 لمشتركي Ultra).
+- ابدأ بالمشهد 2 وحده، وراجعه قبل إكمال الباقي.
+
+## ترتيب التوليد
+| الدور | المشهد | المرجع المرفق |
+|---|---|---|
+| 1 | 2 | بلا مرجع (اختياري: صورة حقيقية لساحل Loftahammar) |
+| 2 | 4 | الملف 01-loftahammars-kyrka-color-2010.jpg كإطار أول |
+| 3 | 3 | بلا مرجع (إعادة تمثيل) |
+| 4 | 6 | بلا مرجع (اختياري: صورة حقيقية لـ Rågö) |
+| 5 | 7 | الملف 06-vaderskar-island-buildings-2018.jpg للمكان |
+| 6 | 1 | صورة الهوية (صورتك) |
+| 7 | 5 | صورة الهوية |
+| 8 | 8 | صورة الهوية |
+
+## 1) المشهد 2
+المرجع: بلا مرجع (اختياري: صورة حقيقية لساحل Loftahammar)
+```text
+Create one vertical 9:16 aerial documentary shot, duration 8 seconds.
+Wide aerial view of a small Swedish coastal village on the Baltic east coast matching the supplied location photo: red wooden houses with white trim, a small harbor, a quiet road, and an archipelago of rocky, pine-covered islands spread toward the horizon. One slow forward aerial glide along the coastline. Soft clear daylight, realistic colors. No people in focus.
+Use only the supplied real location reference; do not invent identifiable buildings, churches or geography.
+Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
+Sound: high soft wind, faint sea.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
+```
+
+## 2) المشهد 4
+المرجع: الملف 01-loftahammars-kyrka-color-2010.jpg كإطار أول
+```text
+Create one vertical 9:16 documentary shot, duration 8 seconds.
+Loftahammars kyrka, the 18th-century parish church, exactly matching the supplied real location photo: smooth white plastered walls, a square west tower with arched windows, a green copper cupola topped by a small lantern with a balcony, clock faces and a gilded cross, a green metal roof over the nave, churchyard and old trees around it. A quiet churchyard path with old trees in the foreground. One slow upward tilt from the path to the church tower. Warm afternoon side light, realistic documentary look.
+Use only the supplied real location reference; do not invent or alter the church architecture.
+Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
+Sound: one distant church bell strike, light birdsong.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
+```
+
+## 3) المشهد 3
+المرجع: بلا مرجع (إعادة تمثيل)
+```text
+Create one vertical 9:16 historical reconstruction shot, duration 8 seconds.
+Early 1600s rural Swedish east coast: a small weathered dark-timber wooden chapel standing alone on a grassy rise near the sea, a few villagers in simple period peasant clothing walking slowly toward it, misty morning, muted earthy colors, painterly but realistic documentary look. The chapel looks aged and worn. One slow forward push-in toward the chapel. Generic reconstruction: do not copy any real existing church.
+Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
+Sound: wind, soft creak of old wood, footsteps on grass.
+No captions, titles, logos, watermark, Arabic text or generated signs. No modern objects. No secondary camera move. No morphing, distorted faces, duplicated people or extra limbs. Music will be added in editing.
+```
+
+## 4) المشهد 6
+المرجع: بلا مرجع (اختياري: صورة حقيقية لـ Rågö)
+```text
+Create one vertical 9:16 nature documentary shot, duration 8 seconds.
+A narrow hiking path on a Swedish archipelago island nature reserve, matching the supplied real location photo: pine trees, smooth granite outcrops, juniper, and the open sea visible at the end of the path; a few small red wooden houses of the island village in the background. One slow forward walking-pace tracking shot along the path. Diffused summer light through the trees. No people in focus.
+Use only the supplied real location reference; do not invent identifiable buildings or geography.
+Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
+Sound: footsteps on rock and pine needles, soft rustle, distant sea.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
+```
+
+## 5) المشهد 7
+المرجع: الملف 06-vaderskar-island-buildings-2018.jpg للمكان
+```text
+Create one vertical 9:16 documentary shot, duration 8 seconds.
+A small old 17th-century chapel on a bare granite island in the outer Swedish archipelago, matching the supplied island reference photo and this verified description: a low timber building clad in red-painted wooden panelling, a tiled gable (saddle) roof, a small porch with the door on the west side. Old fishermen's houses and wooden boats nearby, open sea behind. One slow cinematic orbit around the chapel. Moody golden evening light, wind moving the grass.
+Use only the supplied real location reference; do not invent or alter the chapel or houses.
+Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
+Sound: sea wind, waves breaking on rock.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
+```
+
+## 6) المشهد 1
+المرجع: صورة الهوية (صورتك)
+```text
+Create one vertical 9:16 travel documentary shot, duration 8 seconds.
+Medium shot of the reference presenter standing on smooth pink-grey granite rocks above calm Baltic water, pine-covered skerries and small islands behind him. He turns from the sea and looks calmly into the camera with a slight smile, without speaking. One slow backward dolly that gradually reveals more islands around him. Golden hour, sun behind his shoulder, soft bounce light on the face.
+Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural expression. Identity consistency requires review.
+Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
+Sound: soft waves, one distant seagull, light wind.
+No captions, titles, logos, watermark, Arabic text or generated signs. Place labels are added in editing only. No secondary camera move. No morphing, distorted face, duplicated people or extra limbs. Music will be added in editing.
+```
+
+## 7) المشهد 5
+المرجع: صورة الهوية
+```text
+Create one vertical 9:16 travel documentary shot, duration 8 seconds.
+The reference presenter stands on the open deck of a small passenger archipelago boat on a sunny summer day, holding the railing and looking at rocky, pine-covered islands passing by. He does not speak. Sparkling water and a gentle wake. One steady lateral tracking shot from on board.
+Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural relaxed expression. Identity consistency requires review.
+Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
+Sound: low boat engine, light spray, one seagull.
+No captions, titles, logos, watermark, Arabic text, boat names or generated signs. No secondary camera move. No morphing, distorted face, duplicated people or extra limbs. Music will be added in editing.
+```
+
+## 8) المشهد 8
+المرجع: صورة الهوية
+```text
+Create one vertical 9:16 travel documentary shot, duration 8 seconds.
+Medium close-up of the reference presenter on a small wooden jetty in a quiet Swedish coastal harbor at sunset, small boats moored behind him, calm water. He looks into the camera with a warm, inviting expression and a small nod, without speaking. Leave clear space above his head for a place label added in editing. One slow forward push-in toward his face. Warm sunset light, face clearly lit and balanced with the background.
+Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural warm expression. Identity consistency requires review.
+Audio: silent clip with soft natural ambience only. No speech, no narration, no lip movement.
+Sound: water lapping against the jetty, very low.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing, distorted face, duplicated people or extra limbs. Music will be added in editing.
+```
+
+## إذا فشل مقطع
+- أعد التوليد مرة واحدة بالبرومبت نفسه.
+- إذا فشل مرة ثانية، خصوصًا في مشاهد صورتك (1 و5 و8)، جرّب Veo 3.1 Fast (تقدير 20 رصيدًا).
+- راجع الوجه والعمر والملامح في مشاهدك قبل اعتماد أي مقطع.
+
+## نص التعليق الصوتي (للتسجيل منفصلًا، 10 ثوانٍ لكل مشهد)
+الأسماء السويدية تُنطق بالسويدية.
+
+1. بَلْدَةٌ صَغِيرَةٌ جِدًّا عَلَى سَاحِلِ السُّوَيْدِ، لَكِنَّهَا بَوَّابَةٌ إِلَى مِئَاتِ الْجُزُرِ وَالصُّخُورِ. هَذِهِ Loftahammar، فَهَلْ سَمِعْتُمْ بِهَا مِنْ قَبْلُ؟
+2. تَقَعُ Loftahammar عَلَى السَّاحِلِ الشَّرْقِيِّ لِلسُّوَيْدِ، بَيْنَ Valdemarsvik وَ Västervik. تَتْبَعُ بَلَدِيَّةَ Västervik فِي مُقَاطَعَةِ Kalmar، وَأَمَامَهَا مُبَاشَرَةً أَرْخَبِيلُ Tjust.
+3. فِي أَوَائِلِ الْقَرْنِ السَّابِعَ عَشَرَ، كَانَتْ هُنَا كَنِيسَةٌ خَشَبِيَّةٌ صَغِيرَةٌ اسْمُهَا Hammars kapell. وَمَعَ الزَّمَنِ تَهَالَكَتْ، فَصَارَ لَا بُدَّ مِنْ كَنِيسَةٍ جَدِيدَةٍ.
+4. سَنَةَ أَلْفٍ وَسَبْعِمِئَةٍ وَاثْنَتَيْنِ وَخَمْسِينَ، سُمِحَ بِجَمْعِ تَبَرُّعَاتٍ فِي الْمَمْلَكَةِ كُلِّهَا. وَدُشِّنَتِ الْكَنِيسَةُ الْجَدِيدَةُ سَنَةَ أَلْفٍ وَسَبْعِمِئَةٍ وَأَرْبَعٍ وَسِتِّينَ.
+5. فِي الصَّيْفِ، تَنْطَلِقُ قَوَارِبُ الْأَرْخَبِيلِ مِنْ هُنَا إِلَى جُزُرٍ مِثْلِ Hasselö وَ Rågö، وَحَوْلَكَ صُخُورٌ وَغَابَاتٌ وَمَاءٌ فِي كُلِّ اتِّجَاهٍ.
+6. جَزِيرَةُ Rågö جُزْءٌ مِنْ مَحْمِيَّةٍ طَبِيعِيَّةٍ مُنْذُ عَامِ أَلْفَيْنِ وَثَلَاثَةَ عَشَرَ، فِيهَا قَرْيَةٌ صَغِيرَةٌ، وَمَسَارَانِ لِلْمَشْيِ بَيْنَ الصُّخُورِ وَالْغَابَةِ وَالْبَحْرِ.
+7. وَفِي الْأَرْخَبِيلِ الْخَارِجِيِّ جَزِيرَةُ Väderskär. فِي أَوَائِلِ الْقَرْنِ التَّاسِعَ عَشَرَ عَاشَتْ فِيهَا اثْنَتَانِ وَعِشْرُونَ عَائِلَةً مِنَ الصَّيَّادِينَ، وَلَهَا كَنِيسَةٌ صَغِيرَةٌ قَدِيمَةٌ.
+8. بَلْدَةٌ صَغِيرَةٌ، وَوَرَاءَهَا بَحْرٌ مِنَ الْجُزُرِ. لَوْ زُرْتُمْ Loftahammar، فَإِلَى أَيِّ جَزِيرَةٍ تَبْدَؤُونَ رِحْلَتَكُمْ؟ اكْتُبُوا لَنَا فِي التَّعْلِيقَاتِ.
