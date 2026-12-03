@@ -76,7 +76,7 @@ A narrow hiking path on a Swedish archipelago island nature reserve, matching th
 Use only the supplied real location reference; do not invent identifiable buildings or geography.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
-"جَزِيرَةُ Rågö جُزْءٌ مِنْ مَحْمِيَّةٍ طَبِيعِيَّةٍ مُنْذُ عَامِ أَلْفَيْنِ وَثَلَاثَةَ عَشَرَ، فِيهَا قَرْيَةٌ صَغِيرَةٌ، وَمَسَارٌ لِلْمَشْيِ بَيْنَ الصُّخُورِ وَالْغَابَةِ وَالْبَحْرِ."
+"جَزِيرَةُ Rågö جُزْءٌ مِنْ مَحْمِيَّةٍ طَبِيعِيَّةٍ مُنْذُ عَامِ أَلْفَيْنِ وَثَلَاثَةَ عَشَرَ، فِيهَا قَرْيَةٌ صَغِيرَةٌ، وَمَسَارَانِ لِلْمَشْيِ بَيْنَ الصُّخُورِ وَالْغَابَةِ وَالْبَحْرِ."
 Sound: footsteps on rock and pine needles, soft rustle, distant sea.
 No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
 ```
@@ -85,7 +85,7 @@ No captions, titles, logos, watermark, Arabic text or generated signs. No second
 ## المشهد 7
 ```text
 Create one vertical 9:16 documentary shot, target duration 10 seconds if supported.
-A small old chapel on a bare granite island in the outer Swedish archipelago, exactly matching the supplied real location photo in shape and color. Old fishermen's houses and wooden boats nearby, open sea behind. One slow cinematic orbit around the chapel. Moody golden evening light, wind moving the grass.
+A small old 17th-century chapel on a bare granite island in the outer Swedish archipelago, exactly matching the supplied real location photo: a low timber building clad in red-painted wooden panelling, a tiled gable (saddle) roof, a small porch with the door on the west side. Old fishermen's houses and wooden boats nearby, open sea behind. One slow cinematic orbit around the chapel. Moody golden evening light, wind moving the grass.
 Use only the supplied real location reference; do not invent or alter the chapel or houses.
 Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
 Exact spoken dialogue:
