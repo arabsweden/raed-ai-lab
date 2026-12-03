@@ -36,12 +36,19 @@
 - لا تغطّ العينين. اختبر الاقتصاص داخل المنصة.
 
 ## حزمة النشر
+أُعدت في 2026-12-03. كل معلومة فيها مطابقة لمصدر في `01-brief-and-sources.md`. لا نشر قبل موافقة رائد الصريحة.
+
+### TikTok / Instagram Reels / Facebook
 العنوان:
 Loftahammar… بلدة صغيرة على بوابة مئات الجزر 🇸🇪
 
+عنوان بديل لاختبار A/B:
+بلدة سويدية صغيرة… وأمامها بحر من الجزر 🌊
+
 المنشور:
-بلدة صغيرة جدًا على الساحل الشرقي للسويد، وأمامها أرخبيل Tjust بجزره وصخوره. كنيسة عمرها أكثر من 260 سنة، وقوارب صيفية إلى Hasselö وRågö، وقرية صيادين قديمة في Väderskär.
-لو زرتم Loftahammar، إلى أي جزيرة تبدؤون رحلتكم؟ اكتبوا لنا في التعليقات.
+بلدة صغيرة على الساحل الشرقي للسويد، وأمامها مباشرة أرخبيل Tjust.
+كنيسة دُشّنت سنة 1764، وقوارب صيفية إلى Hasselö وRågö، وجزيرة Väderskär التي عاشت فيها 22 عائلة من الصيادين.
+لو زرتم Loftahammar، إلى أي جزيرة تبدؤون رحلتكم؟ 👇
 
 الهاشتاغات:
 #Loftahammar
@@ -49,10 +56,43 @@ Loftahammar… بلدة صغيرة على بوابة مئات الجزر 🇸�
 #عرب_السويد
 #السويد
 
-## YouTube Shorts — الوصف
-جولة قصيرة في Loftahammar وأرخبيل Tjust: Loftahammars kyrka، قوارب الأرخبيل، Rågö وVäderskär.
-المصادر: Länsstyrelsen Kalmar، Svenska kyrkan Norra Tjust، DigitaltMuseum، Visit Småland. الروابط في `01-brief-and-sources.md`.
+التعليق المثبّت:
+Hasselö ولا Rågö ولا Väderskär؟ اكتبوا اختياركم 👇
+
+### YouTube Shorts
+العنوان:
+Loftahammar | بلدة سويدية صغيرة على بوابة مئات الجزر
+
+الوصف:
+بلدة صغيرة على الساحل الشرقي للسويد، بين Valdemarsvik وVästervik، وأمامها أرخبيل Tjust.
+في هذا الفيديو: Loftahammars kyrka (1764)، قوارب الأرخبيل الصيفية، محمية Rågö، وجزيرة الصيادين Väderskär.
+لو زرتم Loftahammar، إلى أي جزيرة تبدؤون؟
+
+المصادر:
+Länsstyrelsen Kalmar: https://www.lansstyrelsen.se/kalmar/besoksmal/naturreservat/rago.html
+Länsstyrelsen Kalmar: https://www.lansstyrelsen.se/kalmar/besoksmal/kulturmiljoer/vaderskars-kapell.html
+Svenska kyrkan Norra Tjust: https://www.svenskakyrkan.se/norratjust/loftahammars-kyrka
+DigitaltMuseum: https://digitaltmuseum.se/021016784440/loftahammars-kyrka
 مواعيد القوارب موسمية؛ راجع الجدول قبل السفر.
+
+بعض المشاهد مولدة بالذكاء الاصطناعي.
+[سطر يُضاف فقط إذا ظهرت صورة Commons نفسها في الفيديو:]
+صورة Loftahammars kyrka: Meleagros، CC BY-SA 3.0، Wikimedia Commons.
+
+#Loftahammar
+#Västervik
+#عرب_السويد
+#السويد
+
+### الغلاف
+- النص الكبير: Loftahammar (بالسويدية فقط).
+- الصورة: رائد على الصخور من المشهد 1، والجزر خلفه. الوجه طبيعي، بعيد عن النص.
+- اختبره مصغرًا على شاشة الهاتف قبل النشر.
+
+### ملاحظات
+- لا تذكر عدد السكان ولا «خمسة آلاف جزيرة» في المنشور؛ غير متحققين.
+- لا تذكر أسعار أو مواعيد قوارب 2027 قبل التحقق منها.
+- وقت النشر الأفضل: غير متحقق. راجع إحصاءات حسابك.
 
 ## قائمة الفحص قبل النشر
 - [x] مطابقة السنوات 1752 و1764 و2013 ورقم 22 عائلة على صفحات المصادر (2026-12-03).
