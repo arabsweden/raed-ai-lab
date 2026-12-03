@@ -1,0 +1,114 @@
+# برومبتات Flow — Loftahammar
+الحالة: جاهزة للنسخ، لم تُنفّذ. لا اسم صاحب القناة داخل البرومبت.
+للمشاهد 1 و5 و8 أرفق صورة الهوية. وللمشاهد 2 و4 و6 و7 أرفق صورة حقيقية للمكان.
+المدة 10 ثوانٍ هدف مونتاج. إذا كان الطراز يدعم 8 ثوانٍ فقط، مدّد في المونتاج أو اختصر النص.
+التوليد المدفوع ينتظر عرض التكلفة وموافقة رائد. التكلفة غير متحققة حتى اختيار الأداة والطراز.
+البديل الأضمن للصوت: ولّد اللقطات صامتة، وسجّل التعليق منفصلًا في AI Studio أو بصوتك.
+
+## المشهد 1
+```text
+Create one vertical 9:16 travel documentary shot, target duration 10 seconds if supported.
+Medium shot of the reference presenter standing on smooth pink-grey granite rocks above calm Baltic water, pine-covered skerries and small islands behind him. He turns from the sea to look into the camera and speaks. One slow backward dolly that gradually reveals more islands around him. Golden hour, sun behind his shoulder, soft bounce light on the face.
+Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural expression. Identity consistency requires review.
+Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
+Exact spoken dialogue:
+"بَلْدَةٌ صَغِيرَةٌ جِدًّا عَلَى سَاحِلِ السُّوَيْدِ، لَكِنَّهَا بَوَّابَةٌ إِلَى مِئَاتِ الْجُزُرِ وَالصُّخُورِ. هَذِهِ Loftahammar، فَهَلْ سَمِعْتُمْ بِهَا مِنْ قَبْلُ؟"
+Sound: soft waves, one distant seagull, light wind, kept below speech.
+No captions, titles, logos, watermark, Arabic text or generated signs. Place labels are added in editing only. No secondary camera move. No morphing, distorted face, duplicated people or extra limbs. Music will be added in editing.
+```
+النطق: Loftahammar بالسويدية.
+
+## المشهد 2
+```text
+Create one vertical 9:16 aerial documentary shot, target duration 10 seconds if supported.
+Wide aerial view of a small Swedish coastal village on the Baltic east coast matching the supplied location photo: red wooden houses with white trim, a small harbor, a quiet road, and an archipelago of rocky, pine-covered islands spread toward the horizon. One slow forward aerial glide along the coastline. Soft clear daylight, realistic colors. No people in focus.
+Use only the supplied real location reference; do not invent identifiable buildings, churches or geography.
+Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
+Exact spoken dialogue:
+"تَقَعُ Loftahammar عَلَى السَّاحِلِ الشَّرْقِيِّ لِلسُّوَيْدِ، بَيْنَ Valdemarsvik وَ Västervik. تَتْبَعُ بَلَدِيَّةَ Västervik فِي مُقَاطَعَةِ Kalmar، وَأَمَامَهَا مُبَاشَرَةً أَرْخَبِيلُ Tjust."
+Sound: high soft wind, faint sea.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
+```
+النطق: Loftahammar وValdemarsvik وVästervik وKalmar وTjust بالسويدية.
+
+## المشهد 3
+```text
+Create one vertical 9:16 historical reconstruction shot, target duration 10 seconds if supported.
+Early 1600s rural Swedish east coast: a small weathered dark-timber wooden chapel standing alone on a grassy rise near the sea, a few villagers in simple period peasant clothing walking slowly toward it, misty morning, muted earthy colors, painterly but realistic documentary look. The chapel looks aged and worn. One slow forward push-in toward the chapel. Generic reconstruction: do not copy any real existing church.
+Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
+Exact spoken dialogue:
+"فِي أَوَائِلِ الْقَرْنِ السَّابِعَ عَشَرَ، كَانَتْ هُنَا كَنِيسَةٌ خَشَبِيَّةٌ صَغِيرَةٌ اسْمُهَا Hammars kapell. وَمَعَ الزَّمَنِ تَهَالَكَتْ، فَصَارَ لَا بُدَّ مِنْ كَنِيسَةٍ جَدِيدَةٍ."
+Sound: wind, soft creak of old wood, footsteps on grass.
+No captions, titles, logos, watermark, Arabic text or generated signs. No modern objects. No secondary camera move. No morphing, distorted faces, duplicated people or extra limbs. Music will be added in editing.
+```
+النطق: Hammars kapell بالسويدية.
+
+## المشهد 4
+```text
+Create one vertical 9:16 documentary shot, target duration 10 seconds if supported.
+Loftahammars kyrka, the 18th-century parish church, exactly matching the supplied real location photo in shape, color and tower. A quiet churchyard path with old trees in the foreground. One slow upward tilt from the path to the church tower. Warm afternoon side light, realistic documentary look.
+Use only the supplied real location reference; do not invent or alter the church architecture.
+Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
+Exact spoken dialogue:
+"سَنَةَ أَلْفٍ وَسَبْعِمِئَةٍ وَاثْنَتَيْنِ وَخَمْسِينَ، سُمِحَ بِجَمْعِ تَبَرُّعَاتٍ فِي الْمَمْلَكَةِ كُلِّهَا. وَدُشِّنَتِ الْكَنِيسَةُ الْجَدِيدَةُ سَنَةَ أَلْفٍ وَسَبْعِمِئَةٍ وَأَرْبَعٍ وَسِتِّينَ."
+Sound: one distant church bell strike, light birdsong.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
+```
+النطق: لا اسم سويدي في النص المنطوق.
+
+## المشهد 5
+```text
+Create one vertical 9:16 travel documentary shot, target duration 10 seconds if supported.
+The reference presenter stands on the open deck of a small passenger archipelago boat on a sunny summer day, holding the railing and looking at rocky, pine-covered islands passing by. He does not speak; the narration is off-screen, so no lip movement. Sparkling water and a gentle wake. One steady lateral tracking shot from on board.
+Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural relaxed expression. Identity consistency requires review.
+Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization, as off-screen voice-over. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
+Exact spoken dialogue:
+"فِي الصَّيْفِ، تَنْطَلِقُ قَوَارِبُ الْأَرْخَبِيلِ مِنْ هُنَا إِلَى جُزُرٍ مِثْلِ Hasselö وَ Rågö، وَحَوْلَكَ صُخُورٌ وَغَابَاتٌ وَمَاءٌ فِي كُلِّ اتِّجَاهٍ."
+Sound: low boat engine, light spray, one seagull.
+No captions, titles, logos, watermark, Arabic text, boat names or generated signs. No secondary camera move. No morphing, distorted face, duplicated people or extra limbs. Music will be added in editing.
+```
+النطق: Hasselö وRågö بالسويدية.
+
+## المشهد 6
+```text
+Create one vertical 9:16 nature documentary shot, target duration 10 seconds if supported.
+A narrow hiking path on a Swedish archipelago island nature reserve, matching the supplied real location photo: pine trees, smooth granite outcrops, juniper, and the open sea visible at the end of the path; a few small red wooden houses of the island village in the background. One slow forward walking-pace tracking shot along the path. Diffused summer light through the trees. No people in focus.
+Use only the supplied real location reference; do not invent identifiable buildings or geography.
+Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
+Exact spoken dialogue:
+"جَزِيرَةُ Rågö جُزْءٌ مِنْ مَحْمِيَّةٍ طَبِيعِيَّةٍ مُنْذُ عَامِ أَلْفَيْنِ وَثَلَاثَةَ عَشَرَ، فِيهَا قَرْيَةٌ صَغِيرَةٌ، وَمَسَارٌ لِلْمَشْيِ بَيْنَ الصُّخُورِ وَالْغَابَةِ وَالْبَحْرِ."
+Sound: footsteps on rock and pine needles, soft rustle, distant sea.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
+```
+النطق: Rågö بالسويدية.
+
+## المشهد 7
+```text
+Create one vertical 9:16 documentary shot, target duration 10 seconds if supported.
+A small old chapel on a bare granite island in the outer Swedish archipelago, exactly matching the supplied real location photo in shape and color. Old fishermen's houses and wooden boats nearby, open sea behind. One slow cinematic orbit around the chapel. Moody golden evening light, wind moving the grass.
+Use only the supplied real location reference; do not invent or alter the chapel or houses.
+Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
+Exact spoken dialogue:
+"وَفِي الْأَرْخَبِيلِ الْخَارِجِيِّ جَزِيرَةُ Väderskär. فِي أَوَائِلِ الْقَرْنِ التَّاسِعَ عَشَرَ عَاشَتْ فِيهَا اثْنَتَانِ وَعِشْرُونَ عَائِلَةً مِنَ الصَّيَّادِينَ، وَلَهَا كَنِيسَةٌ صَغِيرَةٌ قَدِيمَةٌ."
+Sound: sea wind, waves breaking on rock.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing. Music will be added in editing.
+```
+النطق: Väderskär بالسويدية.
+
+## المشهد 8
+```text
+Create one vertical 9:16 travel documentary shot, target duration 10 seconds if supported.
+Medium close-up of the reference presenter on a small wooden jetty in a quiet Swedish coastal harbor at sunset, small boats moored behind him, calm water. He looks into the camera and asks a friendly question. Leave clear space above his head for a place label added in editing. One slow forward push-in toward his face. Warm sunset light, face clearly lit and balanced with the background.
+Use the uploaded portrait as the primary identity reference. Preserve recognizable facial identity, apparent age, skin tone, hair, eye shape, nose, mouth, jawline and body proportions. No beautification, facial reshaping, slimming or age change. Change only clothing, pose, lighting and background as described. Natural warm expression. Identity consistency requires review.
+Audio: one consistent clear adult Arabic narrator speaking Modern Standard Arabic (Fusha) with correct vocalization. Pronounce all Swedish proper names in Swedish, preserving the original Swedish spelling. Speak the dialogue EXACTLY once as written: no added words, repeated syllables or words, omitted words, filler or paraphrasing. Instruction text must not be spoken. Keep natural pacing; if the dialogue cannot fit, stop for script revision rather than rushing it.
+Exact spoken dialogue:
+"بَلْدَةٌ صَغِيرَةٌ، وَوَرَاءَهَا بَحْرٌ مِنَ الْجُزُرِ. لَوْ زُرْتُمْ Loftahammar، فَإِلَى أَيِّ جَزِيرَةٍ تَبْدَؤُونَ رِحْلَتَكُمْ؟ اكْتُبُوا لَنَا فِي التَّعْلِيقَاتِ."
+Sound: water lapping against the jetty, very low.
+No captions, titles, logos, watermark, Arabic text or generated signs. No secondary camera move. No morphing, distorted face, duplicated people or extra limbs. Music will be added in editing.
+```
+النطق: Loftahammar بالسويدية.
+
+## بديل الصوت عند الإخفاق
+احذف فقرة Audio وExact spoken dialogue، واكتب بدلها:
+`Silent clip with soft natural ambience only. No speech.`
+ثم سجّل التعليق منفصلًا. لا تعتمد مزامنة الشفاه دون مراجعة.
