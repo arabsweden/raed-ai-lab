@@ -25,6 +25,7 @@ jobs:
           mkdir -p dist/prompts
           cp site/index.html dist/index.html
           cp site/services.html dist/services.html
+          cp site/map.html dist/map.html
           cp -R site/models dist/models
           cp -R site/raedabushihab dist/raedabushihab
           cp -R site/usra dist/usra
